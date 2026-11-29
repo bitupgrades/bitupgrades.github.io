@@ -1,0 +1,11 @@
+:root{--bg:#140c0a;--card:#221613;--text:#f6ece6;--accent:#ff6a3d;--muted:#9a8a82}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Inter Tight",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px}
+h1{font-size:2.2rem;line-height:1.15;margin:0 0 8px}
+h2{font-size:1.2rem;margin-top:2rem;color:var(--accent)}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+.card{background:var(--card);border-radius:12px;padding:16px 20px;margin:16px 0}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:32px;font-size:.95rem}
+footer{margin-top:48px;font-size:.9rem;color:var(--muted)}
